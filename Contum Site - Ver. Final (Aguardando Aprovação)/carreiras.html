@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Carreiras | Contum</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="preload" as="image" href="assets/images/equipe.webp" fetchpriority="high" />
+  </head>
+
+  <body class="careers-page">
+    <div data-header></div>
+
+    <main>
+      <section class="page-hero careers-hero">
+        <img decoding="async" loading="eager" fetchpriority="high" src="assets/images/equipe.webp" width="1600" height="1131" alt="Equipe da Contum" />
+        <span class="eyebrow">Carreiras</span>
+        <h1>Trabalhe junto de quem empreende</h1>
+        <p>Buscamos pessoas responsáveis, presentes e comprometidas.</p>
+      </section>
+
+      <section class="section careers-culture reveal">
+        <div class="container careers-layout">
+          <div class="careers-heading">
+            <span class="eyebrow">Cultura Contum</span>
+            <h2>Excelência com proximidade</h2>
+
+            <p class="careers-description">
+              Valorizamos ética, clareza, autonomia responsável e vontade de
+              aprender.
+            </p>
+
+            <figure class="careers-culture-image">
+              <img decoding="async" loading="lazy"
+                src="assets/images/cultura-contum.webp" width="784" height="1168"
+                alt="Equipe da Contum trabalhando em conjunto"
+              />
+            </figure>
+          </div>
+
+          <form
+            class="contact-form careers-form"
+            action="mailto:escritorio@contum.com.br?subject=Candidatura pelo site"
+            method="post"
+            enctype="text/plain"
+          >
+            <div class="careers-form-heading">
+              <span class="eyebrow">Faça parte da equipe</span>
+              <h2>Envie sua candidatura</h2>
+              <p>Preencha seus dados para futuras oportunidades na Contum.</p>
+            </div>
+
+            <label for="candidate-name">Nome completo</label>
+            <input
+              id="candidate-name"
+              name="nome"
+              type="text"
+              placeholder="Digite seu nome completo"
+              autocomplete="name"
+              required
+            />
+
+            <div class="form-row">
+              <div>
+                <label for="candidate-birthdate">Data de nascimento</label>
+                <input
+                  id="candidate-birthdate"
+                  name="data-de-nascimento"
+                  type="date"
+                  autocomplete="bday"
+                  required
+                />
+              </div>
+
+              <div>
+                <label for="candidate-whatsapp">WhatsApp</label>
+                <input
+                  id="candidate-whatsapp"
+                  name="whatsapp"
+                  type="tel"
+                  placeholder="(00) 00000-0000"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  required
+                />
+              </div>
+            </div>
+
+            <label for="candidate-email">E-mail</label>
+            <input
+              id="candidate-email"
+              name="email"
+              type="email"
+              placeholder="nome@exemplo.com"
+              autocomplete="email"
+              required
+            />
+
+            <label for="candidate-address">Endereço</label>
+            <input
+              id="candidate-address"
+              name="endereco"
+              type="text"
+              placeholder="Rua, número e bairro"
+              autocomplete="street-address"
+              required
+            />
+
+            <div class="form-row form-row-location">
+              <div>
+                <label for="candidate-city">Cidade</label>
+                <input
+                  id="candidate-city"
+                  name="cidade"
+                  type="text"
+                  placeholder="Sua cidade"
+                  autocomplete="address-level2"
+                  required
+                />
+              </div>
+
+              <div>
+                <label for="candidate-state">Estado</label>
+                <select
+                  id="candidate-state"
+                  name="estado"
+                  autocomplete="address-level1"
+                  required
+                >
+                  <option value="" selected disabled>Selecione</option>
+                  <option value="AC">AC</option>
+                  <option value="AL">AL</option>
+                  <option value="AP">AP</option>
+                  <option value="AM">AM</option>
+                  <option value="BA">BA</option>
+                  <option value="CE">CE</option>
+                  <option value="DF">DF</option>
+                  <option value="ES">ES</option>
+                  <option value="GO">GO</option>
+                  <option value="MA">MA</option>
+                  <option value="MT">MT</option>
+                  <option value="MS">MS</option>
+                  <option value="MG">MG</option>
+                  <option value="PA">PA</option>
+                  <option value="PB">PB</option>
+                  <option value="PR">PR</option>
+                  <option value="PE">PE</option>
+                  <option value="PI">PI</option>
+                  <option value="RJ">RJ</option>
+                  <option value="RN">RN</option>
+                  <option value="RS">RS</option>
+                  <option value="RO">RO</option>
+                  <option value="RR">RR</option>
+                  <option value="SC">SC</option>
+                  <option value="SP">SP</option>
+                  <option value="SE">SE</option>
+                  <option value="TO">TO</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div>
+                <label for="candidate-area">Área de interesse</label>
+                <select id="candidate-area" name="area-de-interesse" required>
+                  <option value="" selected disabled>Selecione</option>
+                  <option value="contabilidade">Contabilidade</option>
+                  <option value="tributario">Tributário</option>
+                  <option value="trabalhista-previdenciario">Trabalhista/Previdenciário</option>
+                  <option value="financeiro">Financeiro</option>
+                  <option value="legalizacao">Legalização</option>
+                  <option value="administrativo">Administrativo</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="candidate-salary">Pretensão salarial</label>
+                <input
+                  id="candidate-salary"
+                  name="pretensao-salarial"
+                  type="text"
+                  placeholder="R$ 0,00"
+                  inputmode="decimal"
+                  required
+                />
+              </div>
+            </div>
+
+            <label for="candidate-summary">Resumo profissional</label>
+            <textarea
+              id="candidate-summary"
+              name="resumo-profissional"
+              rows="6"
+              maxlength="1200"
+              placeholder="Conte brevemente sobre sua experiência, formação e objetivos profissionais."
+              required
+            ></textarea>
+
+            <fieldset class="careers-form-section">
+              <legend>Formação e Cursos Complementares</legend>
+
+              <label for="candidate-education-level">Nível de escolaridade</label>
+              <select id="candidate-education-level" name="nivel-de-escolaridade" required>
+                <option value="" selected disabled>Selecione</option>
+                <option value="fundamental-incompleto">Fundamental incompleto</option>
+                <option value="fundamental-completo">Fundamental completo</option>
+                <option value="medio-incompleto">Médio incompleto</option>
+                <option value="medio-completo">Médio completo</option>
+                <option value="superior-incompleto">Superior incompleto</option>
+                <option value="superior-completo">Superior completo</option>
+                <option value="pos-graduacao">Pós-graduação/Especialização</option>
+                <option value="mestrado">Mestrado</option>
+                <option value="doutorado">Doutorado</option>
+              </select>
+
+              <h3>Formação principal</h3>
+              <label for="candidate-main-course">Nome do curso</label>
+              <input id="candidate-main-course" name="formacao-principal-curso" type="text" required />
+
+              <div class="form-row">
+                <div>
+                  <label for="candidate-main-institution">Instituição</label>
+                  <input id="candidate-main-institution" name="formacao-principal-instituicao" type="text" required />
+                </div>
+                <div>
+                  <label for="candidate-main-completion">Conclusão</label>
+                  <input id="candidate-main-completion" name="formacao-principal-conclusao" type="month" required />
+                </div>
+              </div>
+
+              <div class="repeatable-heading">
+                <h3>Outros cursos</h3>
+                <button class="repeatable-add" type="button" data-add-repeat="course">+ Adicionar curso</button>
+              </div>
+              <div class="repeatable-list" data-repeat-list="course">
+                <div class="repeatable-item" data-repeat-item>
+                  <div class="repeatable-item-header">
+                    <strong>Curso complementar</strong>
+                    <button class="repeatable-remove" type="button" data-remove-repeat aria-label="Remover curso">×</button>
+                  </div>
+                  <label>Nome do curso<input name="outros-cursos-nome[]" type="text" /></label>
+                  <div class="form-row">
+                    <label>Instituição<input name="outros-cursos-instituicao[]" type="text" /></label>
+                    <label>Conclusão<input name="outros-cursos-conclusao[]" type="month" /></label>
+                  </div>
+                  <label>Duração (horas)<input name="outros-cursos-duracao[]" type="number" min="1" inputmode="numeric" /></label>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="careers-form-section">
+              <legend>Histórico profissional</legend>
+              <div class="repeatable-heading">
+                <p>Adicione suas experiências profissionais mais relevantes.</p>
+                <button class="repeatable-add" type="button" data-add-repeat="job">+ Adicionar experiência</button>
+              </div>
+              <div class="repeatable-list" data-repeat-list="job">
+                <div class="repeatable-item" data-repeat-item>
+                  <div class="repeatable-item-header">
+                    <strong>Experiência profissional</strong>
+                    <button class="repeatable-remove" type="button" data-remove-repeat aria-label="Remover experiência">×</button>
+                  </div>
+                  <label>Empresa<input name="historico-empresa[]" type="text" /></label>
+                  <label>Último cargo<input name="historico-cargo[]" type="text" /></label>
+                  <div class="form-row">
+                    <label>Início<input name="historico-inicio[]" type="month" /></label>
+                    <label>Término<input name="historico-termino[]" type="month" /></label>
+                  </div>
+                  <label>Descrição das principais atividades<textarea name="historico-atividades[]" rows="4"></textarea></label>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="careers-form-section">
+              <legend>Informações complementares</legend>
+              <label for="candidate-additional-information">Conte outras informações que considere importantes</label>
+              <textarea
+                id="candidate-additional-information"
+                name="informacoes-complementares"
+                rows="6"
+                maxlength="1800"
+              ></textarea>
+            </fieldset>
+
+            <div class="careers-consents">
+              <label class="consent-option">
+                <input name="aceite-politica-de-privacidade" type="checkbox" required />
+                <span>Declaro que li e estou ciente da <a href="privacidade.html" target="_blank">Política de Privacidade do Portal de Vagas da Contum</a>. Compreendo que meus dados serão utilizados para administrar meu currículo e processar minha candidatura.</span>
+              </label>
+              <label class="consent-option">
+                <input name="autorizacao-futuras-oportunidades" type="checkbox" />
+                <span>Autorizo a Contum a analisar meu perfil e entrar em contato sobre futuras oportunidades internas compatíveis. Posso revogar esta autorização a qualquer momento.</span>
+              </label>
+              <p class="careers-application-note">Ao selecionar “Enviar candidatura”, você solicita a utilização do seu currículo neste processo seletivo. O cadastro do currículo, isoladamente, não representa candidatura automática a outras vagas.</p>
+            </div>
+
+            <button class="contact-submit" type="submit">
+              Enviar candidatura
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div data-footer></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script>if (window.gsap && window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);</script>
+    <script src="assets/script.js"></script>
+  </body>
+</html>
